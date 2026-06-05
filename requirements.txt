@@ -1,0 +1,72 @@
+# 🏫 Campus Network Monitor - Dépendances Python
+# Projet académique - KEYCE Informatique & IA
+# 
+# Installation : pip install -r requirements.txt
+# 
+# ⚠️ Prérequis système :
+#   - Python 3.11+
+#   - Npcap installé (option WinPcap API-compatible Mode)
+#   - Nmap installé et dans le PATH système
+#   - Privilèges administrateur (pour scan ARP et capture DNS)
+
+# ============================================
+# INTERFACE GRAPHIQUE
+# ============================================
+PyQt6>=6.5.0
+PyQt6-Qt6>=6.5.0
+PyQtGraph>=0.13.0
+
+# ============================================
+# SCAN RÉSEAU & CAPTURE DE PAQUETS
+# ============================================
+scapy>=2.5.0
+python-nmap>=0.7.1
+
+# ============================================
+# MONITORING SYSTÈME & RÉSEAU
+# ============================================
+psutil>=5.9.0
+pysnmp>=4.4.12
+pysnmp-mibs>=0.3.0
+ping3>=4.0.0
+
+# ============================================
+# BASE DE DONNÉES MYSQL (connexion distante au serveur WAMP)
+# ============================================
+mysql-connector-python>=8.0.33
+PyMySQL>=1.0.0
+
+# ============================================
+# INTELLIGENCE ARTIFICIELLE - Kimi API (Moonshot AI)
+# ============================================
+openai>=1.0.0
+requests>=2.31.0
+
+# ============================================
+# RAPPORTS & EXPORT
+# ============================================
+reportlab>=4.0.0
+pandas>=2.0.0
+
+# ============================================
+# CONFIGURATION & UTILITAIRES
+# ============================================
+PyYAML>=6.0
+
+# ============================================
+# TESTS
+# ============================================
+pytest>=7.4.0
+pytest-qt>=4.2.0
+unittest2>=1.1.0
+
+# ============================================
+# PACKAGING (création de l'exécutable .exe)
+# ============================================
+pyinstaller>=6.0.0
+
+# ============================================
+# UTILITAIRES RÉSEAU SUPPLÉMENTAIRES
+# ============================================
+netaddr>=0.8.0
+ipaddress>=1.0.23
